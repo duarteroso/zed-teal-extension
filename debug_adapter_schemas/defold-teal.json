@@ -1,0 +1,30 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Defold (Teal/Lua) Debug Adapter Configuration",
+  "description": "Attach to the Lua DAP server built into the Defold 1.14+ debug engine (game.project: debugger.enabled = 1).",
+  "type": "object",
+  "required": ["request"],
+  "properties": {
+    "request": {
+      "type": "string",
+      "enum": ["attach"],
+      "description": "Only attach is supported: Defold's engine is started by the editor or bob, not by Zed.",
+      "default": "attach"
+    },
+    "host": {
+      "type": "string",
+      "description": "Address of the engine's DAP server (debugger.address in game.project, default 127.0.0.1).",
+      "default": "127.0.0.1"
+    },
+    "port": {
+      "type": "number",
+      "description": "Engine DAP port: debugger.port in game.project, default 8172 + project.instance_index.",
+      "default": 8172
+    },
+    "projectRoot": {
+      "type": "string",
+      "description": "Directory containing game.project. Used to map absolute file paths to the project-relative paths the engine reports, and .tl files to their transpiled .lua.",
+      "default": "$ZED_WORKTREE_ROOT"
+    }
+  }
+}

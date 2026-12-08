@@ -1,0 +1,17 @@
+name = "Teal"
+grammar = "teal"
+path_suffixes = ["tl"]
+line_comments = ["-- "]
+block_comment = ["--[[ ", " ]]"]
+autoclose_before = ";:.,=}])>"
+brackets = [
+    { start = "{", end = "}", close = true, newline = true },
+    { start = "[", end = "]", close = true, newline = true },
+    { start = "(", end = ")", close = true, newline = true },
+    { start = "\"", end = "\"", close = true, newline = false, not_in = ["string", "comment"] },
+    { start = "'", end = "'", close = true, newline = false, not_in = ["string", "comment"] },
+]
+tab_size = 3
+debuggers = ["defold-teal"]
+increase_indent_pattern = "^\\s*(if|elseif|else|do|while|for|repeat|((local|global)\\s+)?(function|record|interface|enum)|.+=\\s*(function|record|enum)|.*[,(]\\s*function)\\b"
+decrease_indent_pattern = "^\\s*(elseif|else|end|until)\\b"
