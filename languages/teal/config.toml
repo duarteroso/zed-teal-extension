@@ -12,5 +12,6 @@ brackets = [
     { start = "'", end = "'", close = true, newline = false, not_in = ["string", "comment"] },
 ]
 tab_size = 4
+hard_tabs = false
 increase_indent_pattern = "^\\s*(if|elseif|else|do|while|for|repeat|((local|global)\\s+)?(function|record|interface|enum)|.+=\\s*(function|record|enum)|.*[,(]\\s*function)\\b"
 decrease_indent_pattern = "^\\s*(elseif|else|end|until)\\b"
