@@ -13,6 +13,3 @@ rev = "ac6b42ffb23d5d52b582c02508dd3524ac0ba3df"
 [language_servers.teal-language-server]
 name = "Teal Language Server"
 languages = ["Teal"]
-
-[debug_adapters.defold-teal]
-schema_path = "debug_adapter_schemas/defold-teal.json"
