@@ -1,6 +1,6 @@
 id = "teal"
 name = "Teal"
-version = "0.1.0"
+version = "2026.12.9"
 schema_version = 1
 authors = ["Rookies Games"]
 description = "Teal (typed Lua dialect) support: syntax highlighting and teal-language-server integration."

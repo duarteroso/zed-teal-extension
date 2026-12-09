@@ -1,6 +1,6 @@
 [package]
 name = "zed_teal"
-version = "0.1.0"
+version = "2026.12.9"
 edition = "2021"
 license = "MIT"
 publish = false
